@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEC 2026 | Tutorial on Evolutionary Feature Reduction for Machine Learning</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      margin-bottom: 0;
+    }
+
+/* Top banner: full-width logo with minimal spacing */
+header .cec-logo-banner {
+  background-color: #fff;
+  text-align: center;
+  padding: 0.3rem 0; /* reduced vertical padding */
+  border-bottom: 1px solid #e0e0e0;
+  margin: 0;
+}
+
+header .cec-logo-banner img {
+  width: 100%;
+  height: auto;
+  max-height: 160px; /* optional: control overall height */
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+    /* Second banner: title */
+    header .session-banner {
+      background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+      color: #fff;
+      text-align: center;
+        padding: 0.3rem 0; /* reduced vertical padding */
+    }
+
+    header .session-banner h1 {
+      font-weight: 700;
+      font-size: 1.6rem;
+      margin-bottom: 0.3rem;
+    }
+
+    header .session-banner p {
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    /* Centered navbar */
+    nav.navbar {
+      background-color: #f8f9fa;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+      justify-content: center;
+    }
+
+    .navbar-nav {
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .navbar-nav .nav-item {
+      margin: 0 0.8rem;
+    }
+
+    /* Minimal spacing between sections */
+    section {
+      padding: 0.5rem 0;
+    }
+
+    .section-title {
+      font-weight: 600;
+      color: #0056b3;
+      margin-bottom: 0.1rem;
+      border-bottom: 1px solid #0056b3;
+      display: inline-block;
+      font-size: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 0.1rem;
+    }
+
+    .card {
+      border-radius: 1rem;
+      border: none;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    footer {
+      background: #f1f3f5;
+      padding: 1.5rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <header>
+    <div class="cec-logo-banner">
+      <img src="CEC2026.jpg" alt="CEC 2026 Logo">
+    </div>
+
+    <div class="session-banner">
+      <div class="container">
+        <h1> Tutorial</h1>
+        <h1> Evolutionary Feature Reduction for Machine Learning</h1>
+        <p>IEEE Congress on Evolutionary Computation 2026 · June 21–26, 2026 · MECC, Maastricht, The Netherland</p>
+      </div>
+    </div>
+  </header>
+
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container justify-content-center">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#scope">Abstract &amp; Learning Objectives</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#topics">Outline</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#dates">Expected Audience Size &amp; Length of the tutorials</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#submission">Relevance</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="#Presenters">Presenters</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <section id="scope">
+      <h2 class="section-title">Abstract &amp; Learning Objectives</h2>  
+      <div class="card p-4 mt-3">
+        <p>In the era of big data, high-dimensional data are ubiquitous across domains, often leading to the curse of dimensionality and redundancy among features. <em>Feature reduction</em>, through either <em>feature selection</em> or <em>feature construction</em>, aims to produce a smaller, more informative feature set to enhance model efficiency, accuracy, and interpretability. However, the vast search space and complex feature interactions make this task challenging. 
+While exhaustive or traditional heuristic searches are computationally expensive or prone to local optima, evolutionary computation (EC) offers a powerful global search capability for effective feature reduction.</p> 
+        <p>This tutorial introduces the general framework of feature reduction and demonstrates how various EC techniques (e.g., genetic algorithms, particle swarm optimization, differential evolution, genetic programming, ant colony optimization, and evolutionary multi-objective optimization) can be applied to real-world tasks in bioinformatics, image analysis, pattern classification, symbolic regression, and cybersecurity, concluding with open challenges and future research directions.</p>
+      </div>
+    </section>
+
+
+
+
+    <section id="topics">
+      <h2 class="section-title">Outline</h2>
+      <div class="card p-4 mt-3">
+        <ul>
+
+        <li><strong>Introduction to feature reduction</strong>
+            <ol type="a">
+                <li>What is feature reduction?</li>
+                <li>Why is feature reduction necessary?</li>
+                <li>Illustrating through real-world examples</li>
+                <li>How to perform feature reduction?</li>
+                <li>How to categorize feature reduction approaches based on the fitness function?</li> 
+            </ol>
+        </li>
+
+        <li><strong>Feature selection</strong>: this section reviews existing works based on how feature selection is represented in different EC algorithms (representations)
+            <ol type="a">
+                <li>Graph-based representations:</li>
+                <li>Tree-based representations:</li>
+                <li>Vector-based representations: most widely used representations</li>
+            </ol>
+        </li>
+
+        <li><strong>Feature construction:</strong> 
+            <ol type="a">
+                <li>Why genetic programming for feature construction?</li>
+                <li>Single-tree representations</li>
+                <li>Multi-tree representations</li>
+            </ol>
+        </li>
+
+        <li><strong>Hybridisation of feature selection and feature construction:</strong> this section reviews an emerging topic in which a subset of original features is combined with a set of new high-level features.
+        </li>
+
+        <li><strong>Real-world applications of feature reduction:</strong> this section illustrates several examples of real-world applications where feature reduction is successfully applied to boost the learning performance.
+        </li>
+
+        <li><strong>Existing challenges</strong>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dates">
+      <h2 class="section-title">Length of the tutorial</h2>
+      <div class="card p-4 mt-3">
+        <ul>
+          <li><strong>Length of the tutorial:</strong> 1.5 hours</li>
+        </ul>
+      </div>
+    </section>
+
+
+
+
+
+
+    
+    <section id="Presenters">
+      <h2 class="section-title">Presenters</h2>
+      <div class="card p-4 mt-3">
+        <ul>
+          <li><strong>Prof Ruwang Jiao</strong></li>
+          <p><a href="ruwangjiao@gmail.com" target="_blank">ruwangjiao@gmail.com</a></p>
+          <p>School of Future Science and Engineering, Soochow University, China</p>
+          <p>Homepage:<a href="https://web.suda.edu.cn/rwjiao/" target="_blank">https://web.suda.edu.cn/rwjiao/</a></p>
+          <li><strong>Dr Bach (Hoai) Nguyen</strong></li>
+          <p><a href="Hoai.Bach.Nguyen@ecs.vuw.ac.nz" target="_blank">Hoai.Bach.Nguyen@ecs.vuw.ac.nz</a></p>
+          <p>Centre for Data Science and Artificial Intelligence & School of Engineering and Computer Science Victoria University of Wellington (VUW),  Wellington 6140, New Zealand</p>
+          <p>Homepage:<a href=" https://people.wgtn.ac.nz/bach.nguyen/" target="_blank"> https://people.wgtn.ac.nz/bach.nguyen/</a></p>         
+          <li><strong>Prof Bing Xue</strong></li>
+          <p><a href="Bing.Xue@ecs.vuw.ac.nz" target="_blank">Bing.Xue@ecs.vuw.ac.nz</a></p>
+          <p>Centre for Data Science and Artificial Intelligence & School of Engineering and Computer Science Victoria University of Wellington (VUW),  Wellington 6140, New Zealand</p>
+          <p>Homepage:<a href=" https://people.wgtn.ac.nz/bing.xue/" target="_blank">  https://people.wgtn.ac.nz/bing.xue/</a></p>         
+
+        </ul>
+        <hr>
+        <h5 class="text-primary fw-bold mt-3">Biographies</h5>
+        <p><strong>Ruwang Jiao</strong> is currently a distinguished professor at Soochow University, China. He currently serves as the Chair of the IEEE Taskforce on Evolutionary Computation for Feature Selection and Construction. He co-chaired the special session at IEEE CEC 2023, IEEE WCCI 2024, and IEEE CEC 2025. He delivered several tutorials at IEEE SSCI and IEEE CEC. He has been invited to serve as a PC member for international conferences such as IJCAI, ECAI, IEEE ICDM, GECCO, IEEE CEC, IEEE SSCI, and Evostar. </p>
+        <p><strong>Bach Nguyen</strong> is a Lecturer in Artificial Intelligence at the CDSAI & School of Engineering and Computer Science, Victoria University of Wellington (VUW). He is the Vice-Chair of the IEEE Task Force on Evolutionary Feature Selection and Construction and the Chair of the IEEE New Zealand Central Section. He is the Publicity Chair of PRICAI 2025. He co-chaired of IEEE Symposium on Computational Intelligence in Data Mining in IEEE SSCI 2021, 2022. He was the organiser of the Special Session on Evolutionary Feature Selection, Construction, and Extraction in IEEE CEC in 2021-2025. He also organized the Special Session on Evolutionary Transfer Learning and Domain Adaptation in SSCI 2021 and 2022. He delivered a Turorial on Evolutionary Feature Reduction in IEEE CEC 2021, IEEE WCCI 2022, IEEE CEC 2023, IEEE WCCI 2024, and IEEE CEC 2025. Dr Nguyen has been serving as a program committee member for over 10 international conferences including AAAI, IJCAI, IEEE CEC, GECCO, and IEEE SSCI.</p>
+        <p><strong>Bing Xue</strong> is a Professor and Deputy Head of School in School of Engineering and Computer Science at VUW. She is also Deputy Director of the CDSAI and Fellow of Engineering of New Zealand. She has over 500 papers published in fully refereed international journals and conferences and her research focuses mainly on evolutionary computation, machine learning, classification, symbolic regression, feature selection, evolving deep neural networks, image analysis, transfer learning, multi-objective machine learning.  Prof Xue is a Member of the IEEE Computational Intelligence Society AdCom, a Member of the ACM SIGEVO Executive Committee, and the Vice-Chair of IEEE Task Force on Evolutionary Feature Selection and Construction. She has also served as an Associate Editor of 8 international journal articles including IEEE TEVC, IEEE CIM, and IEEE TAI.</p>
+        <p>Prof Xue has been organising many international conferences, such as General Chair of PRICAI 2025, Conference Chair of IEEE CEC 2024 and EuroGP 2024. She has also been the organiser of the Special Session on Evolutionary Feature Selection and Construction in IEEE CEC 2015 - 2020. She was a chair for a number of international conferences including the Chair of Women@GECCO 2018 and a co-Chair of the Evolutionary Machine Learning Track for GECCO 2019-2022. She is the Lead Chair of IEEE Symposium on Computational Intelligence in Feature Analysis, Selection, and Learning in Image and Pattern Recognition (FASLIP) at SSCI 2016-2022, a Program Co-Chair of the 7th International Conference on Soft Computing and Pattern Recognition (SoCPaR2015), a Program Chair of the 31st Australasian Joint Conference on Artificial Intelligence, Finance Chair for 2019 IEEE CEC, Tutorial Co-Chair of 2022 IEEE WCCI, and Conference Chair of 2024 IEEE CEC.</p>
+    </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© IEEE WCCI-CEC 2026. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body><div class="xl-chrome-ext-bar_4DB361DE-01F7-4376-B494-639E489D19ED" id="xl_chrome_ext_4DB361DE-01F7-4376-B494-639E489D19ED" data-v-app="" style="display: block;"><div class=""><div id="xl_chrome_ext_video_tag_wrapper_4DB361DE-01F7-4376-B494-639E489D19ED" config="[object Object]" uiversion="v2" exception="false" latestvideosrc="" isshowvideotag="false" isshowdownloadbar="true" isshowcloudaddbar="false"><div class="_video_op_wrapper_96mx8_1" config="[object Object]" uiversion="v2" style="display: none;"><ul class="_video_op_list_96mx8_17"><li class="_op_item_96mx8_39 _download_96mx8_45"><span class="_op_icon_96mx8_25"></span><span class="_op_text_96mx8_31">下载</span></li><li class="_op_item_96mx8_39 _screen_96mx8_51"><span class="_op_icon_96mx8_25"></span><span class="_op_text_96mx8_31">投屏</span></li></ul></div></div><div class="badge_wrapper_4DB361DE-01F7-4376-B494-639E489D19ED _badge_wrapper_wnbzb_1" id="badge_wrapper_4DB361DE-01F7-4376-B494-639E489D19ED"><div class="_logo_wnbzb_24"></div><span class="_line_wnbzb_32"></span><div class="_text_wrapper_wnbzb_39"><span class="_download_icon_wnbzb_51"></span><span class="_text_wnbzb_39">高速下载</span></div></div><!----><!----><!----><!----><div class="_container_wq4mj_4"><!----></div></div></div>
+</html>
